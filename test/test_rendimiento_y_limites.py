@@ -1,12 +1,11 @@
 import sys
 from pathlib import Path
 import time
-import pytest
-import a_estrella
 
 # Añadir la carpeta src al path por seguridad si no se usara el Sources Root de PyCharm
 sys.path.append(str(Path(__file__).resolve().parent.parent / "src"))
 
+import a_estrella
 from a_estrella import calcular_ruta_a_estrella
 
 
