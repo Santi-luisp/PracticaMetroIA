@@ -17,4 +17,4 @@ python main.py
 ```
 
 ## Enlace a la aplicación
-https://nuevometro.streamlit.app/
+https://practica-metrorrey-ia-g7.streamlit.app/
